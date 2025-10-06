@@ -1,33 +1,33 @@
 <!-- GitHub README | Hamza Khan -->
 
-<h1 align="center">👋 Hi, I'm Hamza Khan</h1>
+<h1 align="center"> Hi, I'm Hamza Khan</h1>
 <h3 align="center"> Full Stack Web Developer | Laravel & React Specialist</h3>
 
 <p align="center">
-  🌍 Based in Abu Dhabi, UAE | 📬 hamzakhan.soft.dev@gmail.com  
+   Based in Abu Dhabi, UAE |  hamzakhan.soft.dev@gmail.com  
   <br />
-  🔗 <a href="https://hamzawebdev.com">Portfolio</a> • 
+   <a href="https://hamzawebdev.com">Portfolio</a> • 
   <a href="https://linkedin.com/in/know-about-hamza">LinkedIn</a> • 
   <a href="https://github.com/Hamzakhan8">GitHub</a>
 </p>
 
 ---
 
-### 💡 About Me
+###  About Me
 
 I'm a passionate **Full Stack Web Developer** with over **5+ years of experience** building secure, scalable, and AI-powered web platforms.
 
 Currently working at **Al Ain University**, I specialize in:
-- 🚀 **AI-integrated web apps** using OpenAI & Gemini APIs  
-- 🧱 **Robust backend systems** using Laravel, PHP, and MySQL  
-- 🎨 **Modern UI development** with React, Tailwind CSS & Livewire  
-- 📈 **Smart SEO & performance optimization**  
+-  **AI-integrated web apps** using OpenAI & Gemini APIs  
+-  **Robust backend systems** using Laravel, PHP, and MySQL  
+-  **Modern UI development** with React, Tailwind CSS & Livewire  
+-  **Smart SEO & performance optimization**  
 
 I love transforming complex problems into elegant, user-first web solutions.
 
 ---
 
-### 🧠 Tech Stack & Tools
+###  Tech Stack & Tools
 
 **Languages & Frameworks**  
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -43,13 +43,13 @@ I love transforming complex problems into elegant, user-first web solutions.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 **AI Tools & APIs**  
-🧠 OpenAI / GPT-4  
-🧠 Gemini AI / Google PaLM  
-⚡ Automation & Chatbot integrations  
+ OpenAI / GPT-4  
+ Gemini AI / Google PaLM  
+ Automation & Chatbot integrations  
 
 ---
 
-### 📊 GitHub Stats
+###  GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Hamzakhan8&show_icons=true&theme=tokyonight" alt="Hamza's GitHub stats" />
@@ -61,13 +61,13 @@ I love transforming complex problems into elegant, user-first web solutions.
 
 ---
 
-### 📬 Connect With Me
+###  Connect With Me
 
-- 🌐 Portfolio: [hamzawebdev.com](https://hamzawebdev.com)  
-- 💼 LinkedIn: [linkedin.com/in/know-about-hamza](https://linkedin.com/in/know-about-hamza)  
-- 💌 Email: hamzakhan.soft.dev@gmail.com
+- Portfolio: [hamzawebdev.com](https://hamzawebdev.com)  
+-  LinkedIn: [linkedin.com/in/know-about-hamza](https://linkedin.com/in/know-about-hamza)  
+-  Email: hamzakhan.soft.dev@gmail.com
 
 ---
 
-🔔 *Always learning, always building. Let's create something amazing together!*
+ *Always learning, always building. Let's create something amazing together!*
 
