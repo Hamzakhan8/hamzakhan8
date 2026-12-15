@@ -18,7 +18,8 @@
 I'm an **AI agent builder and full-stack developer** with **6+ years of experience**, based in Abu Dhabi, UAE. I build AI agents and integrate AI into business systems.
 
 Currently working at **Al Ain University**, I specialize in:
--  **AI-integrated web apps** using OpenAI & Gemini APIs  
+-  **AI-integrated web apps** using OpenAI, Claude & Gemini APIs  
+-  **AI agents & workflow automation** with n8n  
 -  **Robust backend systems** using Laravel, PHP, and MySQL  
 -  **Modern UI development** with React, Tailwind CSS & Livewire  
 -  **Smart SEO & performance optimization**  
@@ -49,7 +50,9 @@ I love transforming complex problems into elegant, user-first web solutions.
 
 **AI Tools & APIs**  
  OpenAI / GPT-4  
+ Claude API (Anthropic)  
  Gemini AI / Google PaLM  
+ n8n workflow automation  
  Automation & Chatbot integrations  
 
 ---
