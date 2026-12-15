@@ -1,7 +1,7 @@
 <!-- GitHub README | Hamza Khan -->
 
 <h1 align="center"> Hi, I'm Hamza Khan</h1>
-<h3 align="center"> Full Stack Web Developer | Laravel & React Specialist</h3>
+<h3 align="center"> AI Agent Builder & AI Integration Developer | Full-Stack (React, Node.js, Laravel)</h3>
 
 <p align="center">
    Based in Abu Dhabi, UAE |  hamzakhan.soft.dev@gmail.com  
@@ -15,7 +15,7 @@
 
 ###  About Me
 
-I'm a passionate **Full Stack Web Developer** with over **5+ years of experience** building secure, scalable, and AI-powered web platforms.
+I'm an **AI agent builder and full-stack developer** with **6+ years of experience**, based in Abu Dhabi, UAE. I build AI agents and integrate AI into business systems.
 
 Currently working at **Al Ain University**, I specialize in:
 -  **AI-integrated web apps** using OpenAI & Gemini APIs  
@@ -24,6 +24,11 @@ Currently working at **Al Ain University**, I specialize in:
 -  **Smart SEO & performance optimization**  
 
 I love transforming complex problems into elegant, user-first web solutions.
+
+**Selected AI work**
+- **AI document extraction, Al Ain University:** OCR intake, field extraction, business-rule checks, and an exception queue for staff review
+- **HomeifyAI (co-founder):** AI home redesign platform built with React, Node.js and Docker
+- **Nutrify AI:** personalised meal planning with React and the OpenAI API
 
 ---
 
