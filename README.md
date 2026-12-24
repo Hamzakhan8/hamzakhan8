@@ -74,8 +74,8 @@ Paste a CV and a job posting, and get a resume tailored to that job, ready for a
 ## Where I've worked
 
 - **Al Ain University**, Web Developer, 2024 to now. 20+ university systems, including the official website, Moodle, admissions and HR.
-- **HomeifyAI**, Co-founder, started 2025. AI previews for homeowners and siding contractors.
-- **WorldWebTree**, Co-founder, 2022 to 2024. Laravel and React apps for clients.
+- **[HomeifyAI](https://homeifyai.com)**, Co-founder, started 2025. AI previews for homeowners and siding contractors.
+- **[WorldWebTree](https://worldwebtree.com)**, Co-founder, 2022 to 2024. Laravel and React apps for clients, plus a [marketplace](https://worldwebtree.com/marketplace) of trackers, finance sheets and AI agent skills.
 
 **Training:** AI Agents and Agentic AI with Python, Vanderbilt University (2025) · AI Fluency and Claude Code 101, Anthropic (2026)
 
