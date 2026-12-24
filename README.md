@@ -64,7 +64,7 @@ Paste a CV and a job posting, and get a resume tailored to that job, ready for a
 
 ## What I work with
 
-- **AI:** OpenAI, Claude and Gemini APIs, AI agents, RAG and vector search, LangChain, n8n
+- **AI:** OpenAI, Claude and Gemini APIs, Claude Code, AI agents, RAG and vector search, LangChain, n8n
 - **Frontend:** React, Next.js, TypeScript, Tailwind CSS, Livewire
 - **Backend:** Laravel, PHP, Node.js, Yii, .NET, Python
 - **Data and delivery:** MySQL, PostgreSQL, Docker, AWS, AWS Amplify, CI/CD, WordPress
