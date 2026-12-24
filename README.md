@@ -52,9 +52,9 @@ Reads uploaded documents with OCR, pulls out the fields and checks them against 
 
 ### [Resume.ai](https://github.com/Hamzakhan8/Resume.ai)
 
-Paste a CV and a job posting, and get a resume tailored to that job, ready for applicant tracking systems. Exports to PDF and Word.
+Upload an old CV and get a clear, modern one back, written only from the facts in it. Reads PDF and Word files, and saves as PDF or Word.
 
-`React` `TypeScript` `Tailwind CSS` `Gemini` · [Code](https://github.com/Hamzakhan8/Resume.ai)
+`React` `TypeScript` `Tailwind CSS` `Gemini` · [Live site](https://resume-ai-olive.vercel.app) · [Code](https://github.com/Hamzakhan8/Resume.ai)
 
 </td>
 </tr>
