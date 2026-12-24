@@ -54,7 +54,7 @@ Reads uploaded documents with OCR, pulls out the fields and checks them against 
 
 Upload an old CV and get a clear, modern one back, written only from the facts in it. Reads PDF and Word files, and saves as PDF or Word.
 
-`React` `TypeScript` `Tailwind CSS` `Gemini` · [Live site](https://resume-ai-olive.vercel.app) · [Code](https://github.com/Hamzakhan8/Resume.ai)
+`React` `TypeScript` `Tailwind CSS` · [Live site](https://resume-ai-olive.vercel.app) · [Code](https://github.com/Hamzakhan8/Resume.ai)
 
 </td>
 </tr>
