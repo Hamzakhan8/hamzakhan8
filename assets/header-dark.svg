@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 250" role="img" aria-labelledby="t d">
+  <title id="t">Hamza Khan, AI agents and full-stack web apps</title>
+  <desc id="d">A document moves through extract and check steps, then goes either to done or to a person for review.</desc>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .name { font-size: 54px; font-weight: 700; letter-spacing: -1.2px; fill: #eaf1ff; }
+    .role { font-size: 21px; font-weight: 600; fill: #7fb0ff; }
+    .place { font-size: 17px; fill: #a3b4d3; }
+    .node { fill: #14233f; stroke: #3a5482; stroke-width: 1.5; }
+    .label { font-size: 15px; font-weight: 600; fill: #eaf1ff; text-anchor: middle; }
+    .wire { fill: none; stroke: #3a5482; stroke-width: 2; }
+    .ok { fill: #2f6fe0; }
+    .ask { fill: #b45f06; }
+    .onfill { fill: #ffffff; }
+    .dot { offset-rotate: 0deg; animation: run 6s cubic-bezier(.45,0,.55,1) infinite; }
+    .a { offset-path: path("M452 125 H640 C664 125 660 78 690 78 H706"); }
+    .b { offset-path: path("M452 125 H640 C664 125 660 172 690 172 H706"); animation-delay: 3s; }
+    @keyframes run {
+      0% { offset-distance: 0%; opacity: 0; }
+      8% { opacity: 1; }
+      46% { offset-distance: 100%; opacity: 1; }
+      50%, 100% { offset-distance: 100%; opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none; opacity: 0; } }
+  </style>
+  <rect width="840" height="250" rx="14" fill="#0c1a33"/>
+  <text class="name" x="40" y="116">Hamza Khan</text>
+  <text class="role" x="42" y="152">AI agents and full-stack web apps</text>
+  <text class="place" x="42" y="182">Abu Dhabi, UAE</text>
+
+  <path class="wire" d="M452 125 H640 C664 125 660 78 690 78 H706"/>
+  <path class="wire" d="M640 125 C664 125 660 172 690 172 H706"/>
+  <circle class="dot a ok" r="6" opacity="0"/>
+  <circle class="dot b ask" r="6" opacity="0"/>
+
+  <path d="M424 103 h20 l10 10 v34 h-30 z" fill="#14233f" stroke="#7fb0ff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M431 121 h16 M431 129 h16 M431 137 h10" stroke="#7fb0ff" stroke-width="2" stroke-linecap="round"/>
+  <rect class="node" x="476" y="105" width="74" height="40" rx="8"/>
+  <text class="label" x="513" y="130">Extract</text>
+  <rect class="node" x="570" y="105" width="66" height="40" rx="8"/>
+  <text class="label" x="603" y="130">Check</text>
+  <rect class="ok" x="694" y="58" width="114" height="40" rx="8"/>
+  <text class="label onfill" x="751" y="83">Done</text>
+  <rect class="ask" x="694" y="152" width="114" height="40" rx="8"/>
+  <text class="label onfill" x="751" y="177">Ask a person</text>
+</svg>

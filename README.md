@@ -1,81 +1,86 @@
-<!-- GitHub README | Hamza Khan -->
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Hamza Khan, AI agents and full-stack web apps, Abu Dhabi, UAE">
+</picture></p>
 
-<h1 align="center"> Hi, I'm Hamza Khan</h1>
-<h3 align="center"> AI Agent Builder & AI Integration Developer | Full-Stack (React, Node.js, Laravel)</h3>
+I build AI agents and the web systems they plug into. I'm a web developer at **Al Ain University**, co-founder of **[HomeifyAI](https://homeifyai.com)**, and I've been shipping for the web since 2020.
 
-<p align="center">
-   Based in Abu Dhabi, UAE |  hamzakhan.soft.dev@gmail.com  
-  <br />
-   <a href="https://hamzawebdev.com">Portfolio</a> • 
-  <a href="https://linkedin.com/in/know-about-hamza">LinkedIn</a> • 
-  <a href="https://github.com/Hamzakhan8">GitHub</a>
-</p>
+My rule for AI features: **you should be able to check the result.** Show what changed, keep score, and hand it to a person when the model isn't sure.
+
+<a href="https://linkedin.com/in/know-about-hamza"><img src="./assets/linkedin.svg" alt="LinkedIn"></a> <a href="mailto:hamzakhan.soft.dev@gmail.com"><img src="./assets/email.svg" alt="Email me"></a> <a href="https://homeifyai.com"><img src="./assets/homeifyai.svg" alt="Try HomeifyAI"></a>
+
+## Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [HomeifyAI](https://homeifyai.com)
+
+Add a photo of your house and try new siding colors on it. Only the walls change, and it shows you exactly which parts it touched.
+
+**Checkable because:** if it can't find your walls well enough, it says so and shows no picture.
+
+`React` `Node.js` `Docker` · [Live site](https://homeifyai.com)
+
+</td>
+<td width="50%" valign="top">
+
+### [Smart Money Tracker](https://github.com/Hamzakhan8/crypto-smart-money-tracker)
+
+A self-hosted crypto research dashboard. It scans Binance live, follows whale wallets, and has an AI desk answer yes, watch or no on each setup.
+
+**Checkable because:** every alert is tracked after costs, including the ones that fail.
+
+`TypeScript` `Next.js` `Gemini` `Kotlin` · [Code](https://github.com/Hamzakhan8/crypto-smart-money-tracker)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Document AI, Al Ain University
+
+Reads uploaded documents with OCR, pulls out the fields and checks them against business rules, so staff review less by hand.
+
+**Checkable because:** anything that fails a rule goes to an exception queue for staff.
+
+`OCR` `LLM extraction` `Rule checks` · Internal system
+
+</td>
+<td width="50%" valign="top">
+
+### [Resume.ai](https://github.com/Hamzakhan8/Resume.ai)
+
+Upload a CV and a job posting, and get a resume tailored to that job, ready for applicant tracking systems. Exports to PDF and Word.
+
+`React` `TypeScript` `Tailwind CSS` `Gemini` · [Code](https://github.com/Hamzakhan8/Resume.ai)
+
+</td>
+</tr>
+</table>
+
+**More to look at:** [Clinic dashboard](https://github.com/Hamzakhan8/Clinic-dashboard-) ([demo](https://clinic-dashboard-three.vercel.app)) · [Money management tool](https://github.com/Hamzakhan8/moneymanagementtool) · [Multi-vendor store](https://github.com/Hamzakhan8/Ecommerce_Multivender_website)
+
+## What I work with
+
+- **AI:** OpenAI, Claude and Gemini APIs, AI agents, RAG and vector search, LangChain, n8n
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS, Livewire
+- **Backend:** Laravel, PHP, Node.js, Yii, .NET, Python
+- **Data and delivery:** MySQL, PostgreSQL, Docker, AWS, AWS Amplify, CI/CD, WordPress
+
+<img src="./assets/stack.svg" alt="React, Next.js, TypeScript, Tailwind CSS, Laravel, PHP, Node.js, .NET, Python, MySQL, PostgreSQL, Docker and AWS Amplify icons">
+
+## Where I've worked
+
+- **Al Ain University**, Web Developer, 2024 to now. 20+ university systems, including the official website, Moodle, admissions and HR.
+- **HomeifyAI**, Co-founder, started 2025. AI previews for homeowners and siding contractors.
+- **WorldWebTree**, Full-stack and back-end developer, 2022 to 2024. Laravel and React apps for clients.
+
+**Training:** AI Agents and Agentic AI with Python, Vanderbilt University (2025) · AI Fluency and Claude Code 101, Anthropic (2026)
+
+**Languages:** English, Urdu, Hindi, Pashto
 
 ---
 
-###  About Me
-
-I'm an **AI agent builder and full-stack developer** with **6+ years of experience**, based in Abu Dhabi, UAE. I build AI agents and integrate AI into business systems.
-
-Currently working at **Al Ain University**, I specialize in:
--  **AI-integrated web apps** using OpenAI, Claude & Gemini APIs  
--  **AI agents & workflow automation** with n8n  
--  **Robust backend systems** using Laravel, PHP, and MySQL  
--  **Modern UI development** with React, Tailwind CSS & Livewire  
--  **Smart SEO & performance optimization**  
-
-I love transforming complex problems into elegant, user-first web solutions.
-
-**Selected AI work**
-- **AI document extraction, Al Ain University:** OCR intake, field extraction, business-rule checks, and an exception queue for staff review
-- **HomeifyAI (co-founder):** AI home redesign platform built with React, Node.js and Docker
-- **Nutrify AI:** personalised meal planning with React and the OpenAI API
-
----
-
-###  Tech Stack & Tools
-
-**Languages & Frameworks**  
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-E74430?style=for-the-badge&logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**DevOps, CMS & SEO**  
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-**AI Tools & APIs**  
- OpenAI / GPT-4  
- Claude API (Anthropic)  
- Gemini AI / Google PaLM  
- n8n workflow automation  
- Automation & Chatbot integrations  
-
----
-
-###  GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hamzakhan8&show_icons=true&theme=tokyonight" alt="Hamza's GitHub stats" />
-  <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hamzakhan8&theme=tokyonight" alt="GitHub Streak" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamzakhan8&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-###  Connect With Me
-
-- Portfolio: [hamzawebdev.com](https://hamzawebdev.com)  
--  LinkedIn: [linkedin.com/in/know-about-hamza](https://linkedin.com/in/know-about-hamza)  
--  Email: hamzakhan.soft.dev@gmail.com
-
----
-
- *Always learning, always building. Let's create something amazing together!*
-
+Have a process that still runs on paper, PDFs or copy and paste? [Tell me about it](mailto:hamzakhan.soft.dev@gmail.com).
