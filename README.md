@@ -50,11 +50,13 @@ Reads uploaded documents with OCR, pulls out the fields and checks them against 
 </td>
 <td width="50%" valign="top">
 
-### [Resume.ai](https://github.com/Hamzakhan8/Resume.ai)
+### [SwapResume](https://swapresume.com)
 
-Upload an old CV and get a clear, modern one back, written only from the facts in it. Reads PDF and Word files, and saves as PDF or Word.
+Upload an old CV and get a clear, modern one back. It reads PDF, Word and text files, checks the CV, and saves as PDF or Word.
 
-`React` `TypeScript` `Tailwind CSS` · [Live site](https://resume-ai-olive.vercel.app) · [Code](https://github.com/Hamzakhan8/Resume.ai)
+**Checkable because:** it shows any line it isn't sure about, and AI rewrites appear next to your old line, so you choose.
+
+`TypeScript` `React` `Astro` `PostgreSQL` `AWS Amplify` · [Live site](https://swapresume.com)
 
 </td>
 </tr>
